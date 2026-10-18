@@ -28,7 +28,7 @@ echo "Unpacking official boot image..."
 cd "$WORK_DIR"
 "$MAGISKBOOT" unpack -h "$INPUT_BOOT"
 
-echo "Injecting KernelSU-Next v3.4.1 kernel..."
+echo "Injecting KernelSU-Next v3.4.2 kernel..."
 cp -f "$KERNEL_IMAGE" ./kernel
 
 echo "Repacking boot image preserving official ramdisk and headers..."

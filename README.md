@@ -16,7 +16,7 @@ Pre-built kernel and one-step boot image patcher for the Xiaomi 12 (codename: cu
 
 You can flash the kernel directly through recovery without needing a PC:
 
-1. Download `KernelSU-Next-v3.4.2-cupid-LineageOS.zip` from the [Releases](https://github.com/joaovti/xiaomi-12-lineageos-ksunext/releases) page.
+1. Download `KernelSU-Next-v3.4.2-cupid-LineageOS.zip` from the [Releases](https://github.com/joaovti/xiaomi-12-lineageos-ksunextkernel/releases) page.
 2. In TWRP, go to **Install** and select `KernelSU-Next-v3.4.2-cupid-LineageOS.zip`.
 3. Swipe to confirm flash.
 4. Reboot to system and install the KernelSU-Next Manager APK (v3.4.2 / 33355).
@@ -25,11 +25,11 @@ You can flash the kernel directly through recovery without needing a PC:
 
 ## Option 2: Flash the Pre-Built Boot Image (Fastboot)
 
-If you are using the build `lineage-24.0-20261015-nightly-cupid-signed.zip`:
+If you are using the build `lineage-24.0-20261217-nightly-cupid-signed.zip`:
 
-1. Download the pre-built boot image from the [Releases](https://github.com/joaovti/xiaomi-12-lineageos-ksunext/releases) page:
-   * Compressed Archive (19 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261015.img.zip`
-   * Raw Image (192 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261015.img`
+1. Download the pre-built boot image from the [Releases](https://github.com/joaovti/xiaomi-12-lineageos-ksunextkernel/releases) page:
+   * Compressed Archive (19 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261217.img.zip`
+   * Raw Image (192 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261217.img`
 
 2. Reboot your device to bootloader mode:
    ```bash
@@ -38,7 +38,7 @@ If you are using the build `lineage-24.0-20261015-nightly-cupid-signed.zip`:
 
 3. Flash the boot image:
    ```bash
-   fastboot flash boot boot_ksunext_v3.4.2_lineage24_cupid_20261015.img
+   fastboot flash boot boot_ksunext_v3.4.2_lineage24_cupid_20261217.img
    ```
 
 4. Reboot:
@@ -58,8 +58,8 @@ When a new LineageOS update is released, you can patch its official `boot.img` d
 
 2. Clone this repository:
    ```bash
-   git clone https://github.com/joaovti/xiaomi-12-lineageos-ksunext.git
-   cd xiaomi-12-lineageos-ksunext
+   git clone https://github.com/joaovti/xiaomi-12-lineageos-ksunextkernel.git
+   cd xiaomi-12-lineageos-ksunextkernel
    ```
 
 3. Run the patcher script with your official `boot.img`:

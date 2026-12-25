@@ -25,11 +25,11 @@ You can flash the kernel directly through recovery without needing a PC:
 
 ## Option 2: Flash the Pre-Built Boot Image (Fastboot)
 
-If you are using the build `lineage-24.0-20261217-nightly-cupid-signed.zip`:
+If you are using the build `lineage-24.0-20261224-nightly-cupid-signed.zip`:
 
 1. Download the pre-built boot image from the [Releases](https://github.com/joaovti/xiaomi-12-lineageos-ksunextkernel/releases) page:
-   * Compressed Archive (19 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261217.img.zip`
-   * Raw Image (192 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261217.img`
+   * Compressed Archive (19 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261224.img.zip`
+   * Raw Image (192 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261224.img`
 
 2. Reboot your device to bootloader mode:
    ```bash
@@ -38,7 +38,7 @@ If you are using the build `lineage-24.0-20261217-nightly-cupid-signed.zip`:
 
 3. Flash the boot image:
    ```bash
-   fastboot flash boot boot_ksunext_v3.4.2_lineage24_cupid_20261217.img
+   fastboot flash boot boot_ksunext_v3.4.2_lineage24_cupid_20261224.img
    ```
 
 4. Reboot:
@@ -83,7 +83,7 @@ When a new LineageOS update is released, you can patch its official `boot.img` d
 
 ## Technical Details
 
-* Kernel Version: Linux 5.10.269-gki (Qualcomm SM8450 Waipio)
+* Kernel Version: Linux 5.10.276-gki (Qualcomm SM8450 Waipio)
 * Root Solution: KernelSU-Next v3.4.2 (Build 33355)
 * Compiler: Clang with lld (LLVM 1) matching LineageOS 24 vendor module ABI
 * Companion Module: Fully compatible with the [Xiaomi 12 Thermal & Performance Manager](https://github.com/joaovti/xiaomi-12-thermal-perf-manager)

@@ -25,11 +25,11 @@ You can flash the kernel directly through recovery without needing a PC:
 
 ## Option 2: Flash the Pre-Built Boot Image (Fastboot)
 
-If you are using the build `lineage-24.0-20261224-nightly-cupid-signed.zip`:
+If you are using the build `lineage-24.0-20261231-nightly-cupid-signed.zip`:
 
 1. Download the pre-built boot image from the [Releases](https://github.com/joaovti/xiaomi-12-lineageos-ksunextkernel/releases) page:
-   * Compressed Archive (19 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261224.img.zip`
-   * Raw Image (192 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261224.img`
+   * Compressed Archive (19 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261231.img.zip`
+   * Raw Image (192 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261231.img`
 
 2. Reboot your device to bootloader mode:
    ```bash
@@ -38,7 +38,7 @@ If you are using the build `lineage-24.0-20261224-nightly-cupid-signed.zip`:
 
 3. Flash the boot image:
    ```bash
-   fastboot flash boot boot_ksunext_v3.4.2_lineage24_cupid_20261224.img
+   fastboot flash boot boot_ksunext_v3.4.2_lineage24_cupid_20261231.img
    ```
 
 4. Reboot:

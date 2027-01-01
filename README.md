@@ -16,8 +16,8 @@ Pre-built kernel and one-step boot image patcher for the Xiaomi 12 (codename: cu
 
 You can flash the kernel directly through recovery without needing a PC:
 
-1. Download `KernelSU-Next-v3.4.2-cupid-LineageOS.zip` from the [Releases](https://github.com/joaovti/xiaomi-12-lineageos-ksunextkernel/releases) page.
-2. In TWRP, go to **Install** and select `KernelSU-Next-v3.4.2-cupid-LineageOS.zip`.
+1. Download `KernelSU-Next-v3.5.0-cupid-LineageOS.zip` from the [Releases](https://github.com/joaovti/xiaomi-12-lineageos-ksunextkernel/releases) page.
+2. In TWRP, go to **Install** and select `KernelSU-Next-v3.5.0-cupid-LineageOS.zip`.
 3. Swipe to confirm flash.
 4. Reboot to system and install the KernelSU-Next Manager APK (v3.4.2 / 33355).
 
@@ -28,8 +28,8 @@ You can flash the kernel directly through recovery without needing a PC:
 If you are using the build `lineage-24.0-20261231-nightly-cupid-signed.zip`:
 
 1. Download the pre-built boot image from the [Releases](https://github.com/joaovti/xiaomi-12-lineageos-ksunextkernel/releases) page:
-   * Compressed Archive (19 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261231.img.zip`
-   * Raw Image (192 MB): `boot_ksunext_v3.4.2_lineage24_cupid_20261231.img`
+   * Compressed Archive (19 MB): `boot_ksunext_v3.5.0_lineage24_cupid_20261231.img.zip`
+   * Raw Image (192 MB): `boot_ksunext_v3.5.0_lineage24_cupid_20261231.img`
 
 2. Reboot your device to bootloader mode:
    ```bash
@@ -38,7 +38,7 @@ If you are using the build `lineage-24.0-20261231-nightly-cupid-signed.zip`:
 
 3. Flash the boot image:
    ```bash
-   fastboot flash boot boot_ksunext_v3.4.2_lineage24_cupid_20261231.img
+   fastboot flash boot boot_ksunext_v3.5.0_lineage24_cupid_20261231.img
    ```
 
 4. Reboot:
@@ -69,7 +69,7 @@ When a new LineageOS update is released, you can patch its official `boot.img` d
 
    The script automatically:
    * Unpacks the official boot image preserving its exact Android 17 ramdisk and VBMETA headers.
-   * Injects the pre-compiled KernelSU-Next v3.4.2 kernel (`bin/Image`).
+   * Injects the pre-compiled KernelSU-Next v3.5.0 kernel (`bin/Image`).
    * Repacks into `boot_ksunext_patched.img`.
 
 4. Flash the patched boot image to your device:
@@ -84,7 +84,7 @@ When a new LineageOS update is released, you can patch its official `boot.img` d
 ## Technical Details
 
 * Kernel Version: Linux 5.10.276-gki (Qualcomm SM8450 Waipio)
-* Root Solution: KernelSU-Next v3.4.2 (Build 33355)
+* Root Solution: KernelSU-Next v3.5.0 (Build 33355)
 * Compiler: Clang with lld (LLVM 1) matching LineageOS 24 vendor module ABI
 * Companion Module: Fully compatible with the [Xiaomi 12 Thermal & Performance Manager](https://github.com/joaovti/xiaomi-12-thermal-perf-manager)
 
